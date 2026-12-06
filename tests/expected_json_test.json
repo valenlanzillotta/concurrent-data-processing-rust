@@ -1,0 +1,127 @@
+{
+  "padron": 12345,
+  "top_killers": {
+    "#unknown": {
+      "deaths": 2397,
+      "weapons_percentage": {
+        "Down and Out": 17.73,
+        "M416": 14.98,
+        "SCAR-L": 10.18
+      }
+    },
+    "651651646": {
+      "deaths": 42,
+      "weapons_percentage": {
+        "Down and Out": 28.57,
+        "Mini 14": 35.71,
+        "Mk14": 26.19
+      }
+    },
+    "Diamond1z": {
+      "deaths": 40,
+      "weapons_percentage": {
+        "AKM": 32.5,
+        "M16A4": 35.0,
+        "M249": 27.5
+      }
+    },
+    "EsNmToging": {
+      "deaths": 36,
+      "weapons_percentage": {
+        "Down and Out": 50.0,
+        "Drown": 5.56,
+        "M416": 38.89
+      }
+    },
+    "Happy_sky0505": {
+      "deaths": 40,
+      "weapons_percentage": {
+        "Down and Out": 60.0,
+        "Groza": 12.5,
+        "M16A4": 12.5
+      }
+    },
+    "MoorKin": {
+      "deaths": 35,
+      "weapons_percentage": {
+        "Down and Out": 22.86,
+        "SCAR-L": 42.86,
+        "SKS": 31.43
+      }
+    },
+    "Thanhcold": {
+      "deaths": 38,
+      "weapons_percentage": {
+        "P1911": 13.16,
+        "P92": 36.84,
+        "SCAR-L": 50.0
+      }
+    },
+    "appar1008611": {
+      "deaths": 38,
+      "weapons_percentage": {
+        "AKM": 7.89,
+        "Down and Out": 31.58,
+        "M16A4": 52.63
+      }
+    },
+    "gogolnyg": {
+      "deaths": 62,
+      "weapons_percentage": {
+        "AKM": 8.06,
+        "Down and Out": 56.45,
+        "M16A4": 19.35
+      }
+    },
+    "thecheapercheats": {
+      "deaths": 36,
+      "weapons_percentage": {
+        "M16A4": 5.56,
+        "SCAR-L": 66.67,
+        "Tommy Gun": 22.22
+      }
+    }
+  },
+  "top_weapons": {
+    "AKM": {
+      "average_distance": 14366.61,
+      "deaths_percentage": 8.53
+    },
+    "Bluezone": {
+      "average_distance": 143588.67,
+      "deaths_percentage": 4.86
+    },
+    "Down and Out": {
+      "average_distance": 6581.83,
+      "deaths_percentage": 17.16
+    },
+    "M16A4": {
+      "average_distance": 15163.32,
+      "deaths_percentage": 9.19
+    },
+    "M416": {
+      "average_distance": 12418.71,
+      "deaths_percentage": 11.48
+    },
+    "Mini 14": {
+      "average_distance": 19658.87,
+      "deaths_percentage": 3.05
+    },
+    "Punch": {
+      "average_distance": 154549.36,
+      "deaths_percentage": 2.6
+    },
+    "S1897": {
+      "average_distance": 14797.35,
+      "deaths_percentage": 4.21
+    },
+    "SCAR-L": {
+      "average_distance": 13786.39,
+      "deaths_percentage": 9.4
+    },
+    "UMP9": {
+      "average_distance": 15072.89,
+      "deaths_percentage": 5.54
+    }
+  }
+}
